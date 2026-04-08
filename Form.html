@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <!-- Form Fieldset 1  -->
+    <form action="" method="post" style="width: 400px;">
+        <fieldset>
+<!-- Tital Name -->
+            <legend>Fill The Form</legend>
+<!-- For Name -->
+            <label for="username">Name</label>
+            <input id="username" type="text" placeholder="Enter Name" name="username" maxlength="10" />
+            <br>
+            <br>
+            <!-- For Pwd  -->
+            <label>Password</label>
+            <input type="pwd" placeholder="Enter Password" name="password" minlength="5" maxlength="10" />
+            <br>
+            <br>
+            <!-- for DoB -->
+            <label>Date Of Barth</label>
+            <input type="date" name="dob" />
+            <br>
+            <br>
+            <!-- For Image -->
+            <label>Select Image</label>
+                <img src="./image/profile-picture.jpeg" width="100" height="100" />
+            <br>
+            <br>
+            <!-- For Gander Checbox -->
+            <p>Gander
+            <br>
+            <br>
+                <input name="male" id="male" type="checkbox" value="male" />
+                <label for="male">Male</label>
+                
+                <input name="female" id="female" type="checkbox" value="female" />
+                <label for="female">female</label>
+
+            </p>    
+            
+            
+            <!-- For Nationalities Chekbox -->
+            <p>Select Nationalities
+                <br>
+
+                <input name="nationality1" id="nationality1" type="checkbox" value="pakistani" />
+                <label for="nationality1">Pakistani</label>
+                <br>
+
+                <input name="nationality2" id="nationality2" type="checkbox" value="us" />
+                <label for="nationality2">Us Citizen</label>
+                <br>
+
+                <input name="nationality3" id="nationality3" type="checkbox" value="uk" />
+                <label for="nationality3">UK Citizen</label>
+                </p>
+
+                <br>
+                
+
+                <!-- For City Option's -->
+
+            <label for="city">Select City</label>
+            <select name="city" id="city>
+                
+                <option value="karachi">Karachi</option>
+                <option value="islamabad">Islamabad</option>
+                <option value="lahore">Lahore</option>
+                <option value="peshaware">Peshaware</option>
+                <option value="quaitta">Quaitta</option>
+            </select>
+
+        </fieldset>
+
+        <!-- Fieldset 2 for Profession Experience & Qualification's -->
+
+        <fieldset>
+
+            <legend>Total Profession Experience</legend>
+            <label for="experience">Enter Total Experience</label>
+            <input id="experience" type="number" minlength="5"/>
+
+            <br>
+            <br>
+
+            <label for="qualification">Qualification</label>
+            <select name="qualification id="qualification>
+
+                <option value="qualification">Mid Class</option>
+                <option value="qualification">Matric's</option>
+                <option value="qualification">Intermediatet</option>
+                <option value="qualification">Bachlar's</option>
+                <option value="qualification">Master's</option>
+                
+            </select>
+
+        </fieldset>
+
+        <br>
+        <br>
+
+        <!-- Fieldset 3 For Favourtie Subject's -->
+
+        <fieldset>
+            <label for="subject">Favourtie Subjects</label>
+            <select name="subject id="subject>
+                
+                <option value="maths">Math's</option>
+                <option value="physics">Physics</option>
+                <option value="chemistry">Chemistry</option>
+                <option value="english">English</option>
+                <option value="cumputers">Cumputer's</option>
+            </select>
+        </fieldset>
+    </form>
+</body>
+</html>
